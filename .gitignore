@@ -1,0 +1,6 @@
+*.elf
+*.map
+*_flashed.bin
+build/esp32.esp32.esp32/
+.DS_Store
+Thumbs.db
